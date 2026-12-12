@@ -1,0 +1,33 @@
+LEXASSIST OFFICIAL WEBSITE — DEPLOYMENT CHECKLIST
+
+Current build
+- Static responsive website prepared for deployment.
+- Six divisions, searchable subject catalogue, plan information, official-source links and draft legal pages.
+- No payment checkout included.
+- No user account system, premium content gate, admin CMS or secure client file intake is active.
+- Enquiry form is client-side only: it copies or downloads a summary; it does not email or store submissions.
+
+Recommended publishing path
+1. Register/choose the domain name you own (for example, a LexAssist-branded .in or .com domain, subject to availability).
+2. Create a hosting account in your own name. This build is compatible with static hosting such as Netlify, Cloudflare Pages or GitHub Pages.
+3. Upload the contents of this folder (not the ZIP file itself if the host expects extracted files).
+4. Connect the domain in the hosting dashboard and follow its DNS instructions exactly.
+5. Enable HTTPS/SSL in the host dashboard.
+6. Test the live URL on desktop and mobile, including all policy links and external source links.
+7. Replace any missing verified business contact details before public launch.
+
+Owner information needed before final public launch
+- Exact domain name / chosen host.
+- Official contact email and optional business phone.
+- Public business/initiative address only if you intend to publish one.
+- Confirmed legal entity/ownership wording, if registered. Do not claim registration, incorporation, accreditation or institutional affiliation unless documented.
+- Final professionally reviewed Terms, Privacy Notice and Disclaimer.
+- If you later want enquiry delivery, choose and connect an email/form provider.
+
+Important professional and legal boundaries
+LexAssist is presented as an independent, student-led educational, research and documentation support initiative. It is not a law firm or legal practice, and does not provide independent legal advice, representation, court appearance, signing or filing. Any preliminary research/drafting support must be under the instructions of a responsible advocate, who verifies, settles, approves and takes responsibility for final documents.
+
+Privacy and security
+Do not collect privileged, confidential or sensitive case files through this static site. The current enquiry form does not transmit data to a server. Before adding accounts, paid downloads or document uploads, implement server-side authentication, role-based access, secure storage, access logs, backups, deletion and retention policies, and professionally reviewed privacy terms.
+
+UPI/payment is intentionally excluded from this release.
